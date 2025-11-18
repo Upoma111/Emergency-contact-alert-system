@@ -1,0 +1,24 @@
+﻿  graphic 2.cpp
+D:\Project\proj1\graphic 2.cpp(333,49): warning C4566: character represented by universal-character-name '\U0001F6D1' cannot be represented in the current code page (1252)
+D:\Project\proj1\graphic 2.cpp(336,50): warning C4566: character represented by universal-character-name '\U0001F7E2' cannot be represented in the current code page (1252)
+D:\Project\proj1\graphic 2.cpp(345,28): warning C4566: character represented by universal-character-name '\u2705' cannot be represented in the current code page (1252)
+D:\Project\proj1\graphic 2.cpp(347,32): warning C4566: character represented by universal-character-name '\u2705' cannot be represented in the current code page (1252)
+D:\Project\proj1\graphic 2.cpp(374,15): warning C4566: character represented by universal-character-name '\U0001F6A8' cannot be represented in the current code page (1252)
+D:\Project\proj1\graphic 2.cpp(385,16): warning C4566: character represented by universal-character-name '\u26A0' cannot be represented in the current code page (1252)
+D:\Project\proj1\graphic 2.cpp(469,43): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Project\proj1\graphic 2.cpp(483,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Project\proj1\graphic 2.cpp(483,45): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Project\proj1\graphic 2.cpp(488,69): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Project\proj1\graphic 2.cpp(488,48): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Project\proj1\graphic 2.cpp(493,69): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Project\proj1\graphic 2.cpp(493,47): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Project\proj1\graphic 2.cpp(533,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Project\proj1\graphic 2.cpp(563,43): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Project\proj1\graphic 2.cpp(571,26): warning C4305: 'initializing': truncation from 'double' to 'float'
+D:\Project\proj1\graphic 2.cpp(572,30): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Project\proj1\graphic 2.cpp(586,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Project\proj1\graphic 2.cpp(604,43): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Project\proj1\graphic 2.cpp(632,20): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Project\proj1\graphic 2.cpp(639,58): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Project\proj1\graphic 2.cpp(679,49): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  proj1.vcxproj -> D:\Project\proj1\x64\Debug\proj1.exe
